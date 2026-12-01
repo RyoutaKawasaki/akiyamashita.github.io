@@ -49,7 +49,7 @@ window.PARTNER_MAP_DATA = {
     14: "井上 賢人\n児童発達支援\nひまわりっこ",
     15: "井上 賢人\n丸亀発達支援センター\nPOCKET",
     16: { name: "高師由紀\nクレオ歯科・矯正歯科", url: "https://creo-dental.com/" },
-    17: "",
+    17: { name: "山下 七\n株式会社Heads", url: "https://heads-corporate.com/" },
     18: { name: "山﨑 一樹\n不動産・株式会社makeact", url: "https://www.instagram.com/kazuki.y1988?dlrf=cjdweTlvdzJteWs5&utm_source=qr" },
     19: { name: "広瀬 空\n株式会社GIFT", url: "https://gift-gk.co.jp/" },
     20: "井上 賢人\nLino Ohana",
