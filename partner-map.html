@@ -108,7 +108,7 @@ footer{padding:30px 18px max(30px,env(safe-area-inset-bottom));text-align:center
 </main>
 <footer>Make a Move, World is Yours.｜人生は可能性に溢れている</footer>
 
-<script src="partner-data.js?v=20261201-6"></script>
+<script src="partner-data.js?v=20261202-1"></script>
 <script>
 (function(){
   var data=window.PARTNER_MAP_DATA||{updated:"—",partners:{}};
@@ -168,9 +168,9 @@ footer{padding:30px 18px max(30px,env(safe-area-inset-bottom));text-align:center
       }
       if(text) lines.push(text);
     });
-    if(lines.length>3){
-      lines=lines.slice(0,3);
-      lines[2]=lines[2].slice(0,11)+"…";
+    if(lines.length>4){
+      lines=lines.slice(0,4);
+      lines[3]=lines[3].slice(0,11)+"…";
     }
     return lines.length?lines:[""];
   }
@@ -324,9 +324,11 @@ footer{padding:30px 18px max(30px,env(safe-area-inset-bottom));text-align:center
       label.appendChild(svgElement("rect",{x:to.x-75,y:labelY,width:150,height:58,rx:12,ry:12,"class":"partner-card-bg"}));
       var text=svgElement("text",{x:to.x,"class":"partner-card-text"});
       var lines=partnerLabelLines(name);
-      var firstY=labelY+29-(lines.length-1)*7.5;
+      var lineGap=lines.length>3?12:15;
+      if(lines.length>3) text.style.fontSize="10px";
+      var firstY=labelY+29-(lines.length-1)*lineGap/2;
       lines.forEach(function(line,lineIndex){
-        var tspan=svgElement("tspan",{x:to.x,y:firstY+lineIndex*15});
+        var tspan=svgElement("tspan",{x:to.x,y:firstY+lineIndex*lineGap});
         tspan.textContent=line;
         text.appendChild(tspan);
       });
