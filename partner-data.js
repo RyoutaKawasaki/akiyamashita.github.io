@@ -17,7 +17,7 @@
   3. 空の配列（[]）は「募集中」と表示されます。
 */
 window.PARTNER_MAP_DATA = {
-  updated: "2026.12.01",
+  updated: "2026.12.02",
   sponsorIslands: {
     challenge: [], // 30,000円 CHALLENGE PARTNER
     official: [
@@ -36,12 +36,12 @@ window.PARTNER_MAP_DATA = {
     1: { name: "山下アキ\n株式会社さぁ行こう\nInstagram", url: "https://www.instagram.com/aki.yamashita_saaicou?xtok=d3diN21sNWh6bDV6&utm_source=qr" },
     2: { name: "山下アキ\n株式会社さぁ行こう\nアッ氣学", url: "https://youtu.be/yf1KnHLrPdk?si=2rSc2-aensWpWh89" },
     3: { name: "山下アキ\n株式会社さぁ行こう\n経営の次の一手を読む", url: "https://www.aki-yamashita.com/" },
-    4: "",
+    4: { name: "広瀬空\nけんと大好き\n株式会社GIFT", url: "https://gift-gk.co.jp/" },
     5: { name: "株式会社Moa", url: "https://moa16.co.jp/recruit/" },
     6: "井上 賢人\n株式会社アデランテ",
     7: "桑島 正道\n株式会社トータルアセットパートナー",
     8: { name: "鳥飼弘幸\n株式会社鳥飼", url: "https://r.goope.jp/torikai-tosou/about" },
-    9: "",
+    9: { name: "広瀬空\nりょうたビックラブ\n株式会社GIFT", url: "https://gift-gk.co.jp/" },
     10: { name: "山内麻由\nさぬきうどん溜", url: "https://tamariudon.com/" },
     11: "松家 徹\n自動車整備",
     12: { name: "小古瀬紘子", url: "https://www.instagram.com/hiiiroo2033?exln=MTE3a3Qzem9hNHlk" },
@@ -56,17 +56,17 @@ window.PARTNER_MAP_DATA = {
     21: { name: "松本周\n松本周税理士事務所", url: "https://www.tax-gian.com/" },
     22: { name: "大西孝二\nさんがわ自動車学校", url: "https://menkyo-ryugaku.com/" },
     23: "井上 賢人\nPlan Center KOA",
-    24: "",
+    24: { name: "広瀬空\nアキは未来のお母さん\n株式会社GIFT", url: "https://gift-gk.co.jp/" },
     25: "井上 賢人\nアキ後援会会員",
     26: { name: "ＫＡＩ　滝本早月\nＫＡＩ", url: "https://www.instagram.com/kai_createshop?exln=N29raHRxOHFpcms3&utm_source=qr" },
     27: { name: "八木真理子\nデザインで応援する人", url: "https://www.instagram.com/laughstyle_y/" },
     28: "井上 賢人\nリョータのマブのダチ",
-    29: "",
+    29: { name: "広瀬空\nゆうじろうの待ち受け\n株式会社GIFT", url: "https://gift-gk.co.jp/" },
     30: { name: "蒲生亜季\n建築業\n株式会社雑賀工務店", url: "https://saiga-k.co.jp/" },
     31: { name: "滝本　海\nお魚イラストレーター\nＵＭＩ", url: "https://www.instagram.com/umi_loves_drawing" },
-    32: "",
+    32: { name: "広瀬空\n山下ナナと花束みたいな恋をしたい\n株式会社GIFT", url: "https://gift-gk.co.jp/" },
     33: "井上 賢人\nソラに恩を投げつけたい人",
-    34: "",
+    34: { name: "中野晃希\nGIFTの最強ナンバー2\n株式会社GIFT", url: "https://gift-gk.co.jp/" },
     35: "井上 賢人\nノリ教布教してる人",
     36: "井上 賢人\nフジモンの筋肉触りたい人",
     37: { name: "赤石理人\n株式会社ケアイノベート", url: "https://care-innovate.jp/recruit" },
